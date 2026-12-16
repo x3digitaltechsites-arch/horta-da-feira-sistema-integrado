@@ -8,7 +8,7 @@ let activeCategory="Todos",cart={};
 const $=s=>document.querySelector(s);
 function renderTabs(){
   const cats=["Todos",...new Set(products.map(p=>p.category))];
-  $("#category-tabs").innerHTML=cats.map(c=>' u003cbutton type="button" data-category="'+c+'" class="'+(c===activeCategory?"active":"")+'" u003e'+c+' u003c/button u003e').join("")
+  $("#category-tabs").innerHTML=cats.map(c=>' <button type="button" data-category="'+c+'" class="'+(c===activeCategory?"active":"")+'" >'+c+' </button >').join("")
 }
 function renderProducts(){
   const q=$("#search").value.trim().toLocaleLowerCase("pt-BR");
@@ -16,13 +16,13 @@ function renderProducts(){
     (activeCategory==="Todos"||p.category===activeCategory)&&
     p.name.toLocaleLowerCase("pt-BR").includes(q)
   ));
-  $("#product-grid").innerHTML=list.length?list.map(p=>' u003carticle class="product" u003e\u003cdiv class="emoji" u003e'+p.emoji+' u003c/div u003e\u003ch3 u003e'+p.name+' u003c/h3 u003e\u003cspan class="category" u003e'+p.category+' u003c/span u003e\u003cdiv class="product-bottom" u003e\u003cstrong u003e'+money(p.price)+' u003c/strong u003e\u003cbutton class="add" type="button" data-add="'+p.id+'" u003e+ Adicionar u003c/button u003e\u003c/div u003e\u003c/article u003e').join(""):` u003cp class="no-results" u003eNenhum produto encontrado. u003c/p u003e`
+  $("#product-grid").innerHTML=list.length?list.map(p=>' <article class="product" ><div class="emoji" >'+p.emoji+' </div ><h3 >'+p.name+' </h3 ><span class="category" >'+p.category+' </span ><div class="product-bottom" ><strong >'+money(p.price)+' </strong ><button class="add" type="button" data-add="'+p.id+'" >+ Adicionar </button ></div ></article >').join(""):` <p class="no-results" >Nenhum produto encontrado. </p >`
 }
 function renderCart(){
   const rows=Object.entries(cart).filter(([,qty])=>qty>0).map(([id,qty])=>({p:products[Number(id)],qty}))
   $("#cart-count").textContent=rows.reduce((s,r)=>s+r.qty,0)
   $("#cart-total").textContent=money(rows.reduce((s,r)=>s+r.p.price*r.qty,0))
-  $("#cart-items").innerHTML=rows.length?rows.map(({p,qty})=>` u003cdiv class="cart-row" u003e\u003cdiv u003e\u003cstrong u003e${p.emoji} ${p.name} u003c/strong u003e\u003csmall u003e${money(p.price)} cada · ${money(p.price*qty)} u003c/small u003e\u003c/div u003e\u003cdiv class="qty" u003e\u003cbutton type="button" data-id="${p.id}" data-delta="-1" aria-label="Diminuir" u003e− u003c/button u003e\u003cb u003e${qty} u003c/b u003e\u003cbutton type="button" data-id="${p.id}" data-delta="1" aria-label="Aumentar" u003e+ u003c/button u003e\u003c/div u003e\u003c/div u003e`).join(""):` u003cp class="empty" u003eSua sacola ainda está vazia. u003c/p u003e`
+  $("#cart-items").innerHTML=rows.length?rows.map(({p,qty})=>` <div class="cart-row" ><div ><strong >${p.emoji} ${p.name} </strong ><small >${money(p.price)} cada · ${money(p.price*qty)} </small ></div ><div class="qty" ><button type="button" data-id="${p.id}" data-delta="-1" aria-label="Diminuir" >− </button ><b >${qty} </b ><button type="button" data-id="${p.id}" data-delta="1" aria-label="Aumentar" >+ </button ></div ></div >`).join(""):` <p class="empty" >Sua sacola ainda está vazia. </p >`
 }
 function openCart(){
   $("#cart").classList.add("open");
