@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174d35">
+  <meta name="description" content="Login administrativo - AMS Granjeiro Hortifruti">
+  <title>Login Administrativo - AMS Granjeiro Hortifruti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="topline">Fresquinho, selecionado e pertinho de você</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AMS Granjeiro Hortifruti - início">
+      <span class="brand-mark">AMS</span>
+      <span><strong>Granjeiro</strong><small>HORTIFRUTI</small></span>
+    </a>
+    <nav class="desktop-nav"><a href="#catalogo">Produtos</a><a href="#sobre">Sobre a loja</a></nav>
+  </header>
+
+  <main class="login-section">
+    <div class="login-card">
+      <div class="login-header">
+        <h1>Login Administrativo</h1>
+        <p>Para gerenciar o catálogo e as configurações da loja</p>
+      </div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="admin-username">Usuário</label>
+          <input type="text" id="admin-username" placeholder="admin" required>
+        </div>
+
+        <div class="form-group">
+          <label for="admin-password">Senha</label>
+          <input type="password" id="admin-password" placeholder="password123" required>
+        </div>
+
+        <button type="submit" class="primary-button">Entrar</button>
+      </form>
+
+      <div class="login-footer">
+        <p>Não tem conta? <a href="#">Crie uma</a></p>
+      </div>
+    </div>
+  </main>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Seu pedido" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow">SEU CARRINHO</span><h2>Meu pedido</h2></div><button class="close-cart" id="close-cart" aria-label="Fechar carrinho">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>🧺</span><b>Seu carrinho está vazio</b><p>Adicione produtos para montar seu pedido.</p><button class="continue-shopping" id="continue-shopping">Escolher produtos</button></div>
+    <div class="drawer-bottom" id="drawer-bottom" hidden>
+      <div class="total-line"><span>Subtotal estimado</span><strong id="cart-total">R$ 0,00</strong></div>
+      <small>O valor final e a disponibilidade serão confirmados pelo atendimento.</small>
+      <label class="customer-label" for="customer-name">Seu nome (opcional)</label>
+      <input id="customer-name" class="customer-input" placeholder="Como podemos chamar você?">
+      <button class="checkout-button" id="checkout">Enviar pedido pelo WhatsApp <span>↗</span></button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <script src="./app.js"></script>
+</body>
+</html>

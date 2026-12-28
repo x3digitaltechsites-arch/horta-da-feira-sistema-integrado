@@ -1,23 +1,94 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#245b36"><title>Horta da Feira | AMS Granjeiro Hortifruti</title>
-<meta name="description" content="Frutas, verduras e produtos fresquinhos. Monte sua sacola e peça pelo WhatsApp.">
-<link rel="stylesheet" href="./styles.css"><script src="./app.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174d35">
+  <meta name="description" content="AMS Granjeiro Hortifruti. Consulte produtos e preços e faça seu pedido pelo WhatsApp.">
+  <title>AMS Granjeiro Hortifruti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<header class="header">
-<a class="brand" href="#inicio"><img src="https://horta-da-feira.pages.dev/assets/logo-ams-hortifruti.png" alt="AMS Granjeiro Hortifruti" onerror="this.hidden=true"><span><b>AMS Granjeiro</b><small>HORTIFRUTI</small></span></a>
-<nav><a href="#produtos">Produtos</a><a href="#como-funciona">Como funciona</a><button id="open-cart" type="button">Sacola <b id="cart-count">0</b></button></nav>
-</header>
-<main>
-<section class="hero" id="inicio"><div><p class="eyebrow">FRESQUINHO, SELECIONADO COM CARINHO</p><h1>DA FEIRA PARA<br><em>A SUA CASA.</em></h1><p>Frutas, verduras e muito mais para deixar sua rotina mais leve e saborosa. Escolha seus produtos e peça pelo WhatsApp.</p><a class="btn light" href="#produtos">Ver produtos →</a></div><div class="hero-art" aria-hidden="true"><div class="sun"></div><span>🥬 🍊 🥑</span><strong>Fresquinho<br>faz diferença.</strong></div></section>
-<section class="benefits" id="como-funciona"><article><span>☀️</span><div><b>Escolhidos no dia</b><p>Qualidade e cuidado em cada escolha.</p></div></article><article><span>🧺</span><div><b>Monte sua sacola</b><p>Escolha seus favoritos com praticidade.</p></div></article><article><span>💬</span><div><b>Atendimento próximo</b><p>Finalize seu pedido diretamente pelo WhatsApp.</p></div></article></section>
-<section class="catalog" id="produtos"><div class="heading"><div><p class="eyebrow">NOSSA SELEÇÃO</p><h2>A feira da semana</h2><p>Encontre seus produtos e monte sua sacola.</p></div><input id="search" type="search" placeholder="⌕ Buscar produto..." aria-label="Buscar produto"></div><div id="category-tabs" class="tabs" aria-label="Categorias"></div><div id="product-grid" class="grid" aria-live="polite"></div><p class="note">Preços de referência recuperados do catálogo publicado. Confirme disponibilidade e valores pelo WhatsApp antes de concluir.</p></section>
-<section class="closing"><p class="eyebrow">QUALIDADE QUE VOCÊ SENTE</p><h2>FRESQUINHO FAZ<br><em>DIFERENÇA.</em></h2><a class="btn dark" href="https://wa.me/5591982326092" target="_blank" rel="noopener">Fale com a gente</a></section>
-</main>
-<footer><b>AMS Granjeiro Hortifruti</b><span>Da feira para a sua casa.</span><a href="https://wa.me/5591982326092" target="_blank" rel="noopener">WhatsApp: (91) 98232-6092</a></footer>
-<div id="backdrop" class="backdrop" hidden></div>
-<aside id="cart" class="cart" aria-hidden="true"><div class="cart-head"><div><p class="eyebrow">SEU PEDIDO</p><h2>Sua sacola</h2></div><button id="close-cart" class="close" aria-label="Fechar sacola">×</button></div><div id="cart-items" class="cart-items"><p class="empty">Sua sacola ainda está vazia.</p></div><div class="cart-footer"><label for="customer">Seu nome</label><input id="customer" autocomplete="name" placeholder="Como podemos chamar você?"><label for="note">Observação (opcional)</label><textarea id="note" rows="2" placeholder="Ex.: entregar no período da tarde"></textarea><div class="total"><span>Total estimado</span><b id="cart-total">R$ 0,00</b></div><button id="checkout" class="btn green" type="button">Enviar pedido pelo WhatsApp</button><small>O pedido será enviado para confirmação de disponibilidade, valores e entrega.</small></div></aside>
-</body></html>
+  <div class="topline">Fresquinho, selecionado e pertinho de você</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AMS Granjeiro Hortifruti - início">
+      <span class="brand-mark">AMS</span>
+      <span><strong>Granjeiro</strong><small>HORTIFRUTI</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#catalogo">Produtos</a>
+      <a href="#sobre">Sobre a loja</a>
+      <span id="auth-status">Entrar</span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> QUALIDADE PARA O SEU DIA</span>
+        <h1>Mais sabor e frescor <em>na sua mesa.</em></h1>
+        <p>Escolha seus produtos, monte seu pedido e envie tudo diretamente pelo WhatsApp.</p>
+        <a class="primary-link" href="#catalogo">Ver produtos <span>↓</span></a>
+        <div class="hero-trust"><span>✓</span> Pedido simples e rápido pelo WhatsApp</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de frutas e vegetais">
+        <div class="art-circle"></div><div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div>
+        <div class="produce produce-one">🥑</div><div class="produce produce-two">🍊</div>
+        <div class="produce produce-three">🍅</div><div class="produce produce-four">🥬</div>
+        <div class="produce produce-five">🍍</div><div class="art-caption">FRESCO<br><b>TODO DIA</b></div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Vantagens">
+      <div><span class="benefit-icon">✳</span><span><b>Seleção cuidadosa</b><small>Produtos para sua rotina</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>Pedido pelo WhatsApp</b><small>Prático e sem complicação</small></span></div>
+      <div><span class="benefit-icon">⌁</span><span><b>Preços transparentes</b><small>Consulte a lista disponível</small></span></div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading">
+        <div><span class="eyebrow">NOSSO CATÁLOGO</span><h2>Escolha seus <em>favoritos</em></h2><p>Confira os produtos disponíveis na lista de preços.</p></div>
+        <div class="catalog-meta"><span class="live-dot"></span><span id="product-total">20 produtos</span></div>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Buscar produto..." autocomplete="off"><kbd>⌘ K</kbd></label>
+        <div class="filters" id="filters" aria-label="Filtrar por categoria">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Frutas">Frutas</button>
+          <button class="filter" data-category="Legumes e verduras">Legumes e verduras</button>
+          <button class="filter" data-category="Mercearia e outros">Mercearia e outros</button>
+        </div>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="price-note">* <span id="price-note">Preços sujeitos a alterações.</span> Lista de preços de 18/11/2026.</p>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-mark">AMS</div>
+      <div><span class="eyebrow">AMS GRANJEIRO HORTIFRUTI</span><h2>Seu pedido começa <em>por aqui.</em></h2><p>Monte sua seleção no catálogo e envie pelo WhatsApp. A confirmação de disponibilidade e do valor final será feita no atendimento.</p></div>
+      <a class="whatsapp-link" href="https://wa.me/5591982326092" target="_blank" rel="noopener">Falar no WhatsApp ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">AMS <span>GRANJEIRO HORTIFRUTI</span></a><span>© <span id="year"></span> AMS Granjeiro Hortifruti</span></footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Seu pedido" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow">SEU CARRINHO</span><h2>Meu pedido</h2></div><button class="close-cart" id="close-cart" aria-label="Fechar carrinho">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>🧺</span><b>Seu carrinho está vazio</b><p>Adicione produtos para montar seu pedido.</p><button class="continue-shopping" id="continue-shopping">Escolher produtos</button></div>
+    <div class="drawer-bottom" id="drawer-bottom" hidden>
+      <div class="total-line"><span>Subtotal estimado</span><strong id="cart-total">R$ 0,00</strong></div>
+      <small>O valor final e a disponibilidade serão confirmados pelo atendimento.</small>
+      <label class="customer-label" for="customer-name">Seu nome (opcional)</label>
+      <input id="customer-name" class="customer-input" placeholder="Como podemos chamar você?">
+      <button class="checkout-button" id="checkout">Enviar pedido pelo WhatsApp <span>↗</span></button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <script src="./app.js"></script>
+</body>
+</html>

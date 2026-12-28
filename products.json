@@ -1,0 +1,170 @@
+{
+  "store": "AMS Granjeiro Hortifruti",
+  "company": "A M DE SARGES COMERCIO",
+  "whatsapp": "5591982326092",
+  "priceListDate": "2026-11-18",
+  "priceNote": "Preços sujeitos a alterações.",
+  "currency": "BRL",
+  "products": [
+    {
+      "id": "abacaxi",
+      "name": "ABACAXI",
+      "unit": "UND",
+      "price": 5.8,
+      "category": "Frutas",
+      "emoji": "🍍"
+    },
+    {
+      "id": "banana",
+      "name": "BANANA",
+      "unit": "KG",
+      "price": 6.4,
+      "category": "Frutas",
+      "emoji": "🍌"
+    },
+    {
+      "id": "banana-comprida",
+      "name": "BANANA COMPRIDA",
+      "unit": "KG",
+      "price": 6.9,
+      "category": "Frutas",
+      "emoji": "🍌"
+    },
+    {
+      "id": "batata-escovada",
+      "name": "BATATA ESCOVADA",
+      "unit": "KG",
+      "price": 7.3,
+      "category": "Legumes e verduras",
+      "emoji": "🥔"
+    },
+    {
+      "id": "batata-doce",
+      "name": "BATATA DOCE",
+      "unit": "KG",
+      "price": 4.9,
+      "category": "Legumes e verduras",
+      "emoji": "🍠"
+    },
+    {
+      "id": "cebola",
+      "name": "CEBOLA",
+      "unit": "KG",
+      "price": 10.8,
+      "category": "Legumes e verduras",
+      "emoji": "🧅"
+    },
+    {
+      "id": "cebola-roxa",
+      "name": "CEBOLA ROXA",
+      "unit": "KG",
+      "price": 8.5,
+      "category": "Legumes e verduras",
+      "emoji": "🧅"
+    },
+    {
+      "id": "cenoura-g",
+      "name": "CENOURA G",
+      "unit": "KG",
+      "price": 6.0,
+      "category": "Legumes e verduras",
+      "emoji": "🥕"
+    },
+    {
+      "id": "cenoura-m",
+      "name": "CENOURA M",
+      "unit": "KG",
+      "price": 9.7,
+      "category": "Legumes e verduras",
+      "emoji": "🥕"
+    },
+    {
+      "id": "carvao",
+      "name": "CARVÃO",
+      "unit": "SC",
+      "price": 55.0,
+      "category": "Mercearia e outros",
+      "emoji": "🪵"
+    },
+    {
+      "id": "couve-manteiga",
+      "name": "COUVE MANTEIGA",
+      "unit": "MÇ",
+      "price": 3.2,
+      "category": "Legumes e verduras",
+      "emoji": "🥬"
+    },
+    {
+      "id": "laranja",
+      "name": "LARANJA",
+      "unit": "KG",
+      "price": 26.0,
+      "category": "Frutas",
+      "emoji": "🍊"
+    },
+    {
+      "id": "limao-regional",
+      "name": "LIMÃO REGIONAL",
+      "unit": "KG",
+      "price": 119.6,
+      "category": "Frutas",
+      "emoji": "🍋"
+    },
+    {
+      "id": "melancia",
+      "name": "MELANCIA",
+      "unit": "KG",
+      "price": 2.7,
+      "category": "Frutas",
+      "emoji": "🍉"
+    },
+    {
+      "id": "morango-200g",
+      "name": "MORANGO 200 G",
+      "unit": "FOR",
+      "price": 17.9,
+      "category": "Frutas",
+      "emoji": "🍓"
+    },
+    {
+      "id": "ovo-extra",
+      "name": "OVO EXTRA",
+      "unit": "UND",
+      "price": 0.54,
+      "category": "Mercearia e outros",
+      "emoji": "🥚"
+    },
+    {
+      "id": "tomate-cereja-480g",
+      "name": "TOMATE CEREJA 480 G",
+      "unit": "FOR",
+      "price": 8.3,
+      "category": "Legumes e verduras",
+      "emoji": "🍅"
+    },
+    {
+      "id": "tomate-pernambuco",
+      "name": "TOMATE PERNAMBUCO",
+      "unit": "KG",
+      "price": 10.25,
+      "category": "Legumes e verduras",
+      "emoji": "🍅"
+    },
+    {
+      "id": "uva-black",
+      "name": "UVA BLACK",
+      "unit": "KG",
+      "price": 20.0,
+      "category": "Frutas",
+      "emoji": "🍇"
+    },
+    {
+      "id": "pimenta-de-tucupi-300ml",
+      "name": "PIMENTA DE TUCUPI 300 ML",
+      "unit": "LT",
+      "price": 5.6,
+      "category": "Mercearia e outros",
+      "emoji": "🌶️"
+    }
+  ]
+}
